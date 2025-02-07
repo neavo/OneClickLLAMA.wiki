@@ -1,0 +1,2 @@
+- 确保安装了 `最新版本` 的 [KeywordGacha](https://github.com/neavo/KeywordGacha) 应用
+- 保持默认设置即可
