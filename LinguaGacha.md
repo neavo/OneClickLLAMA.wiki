@@ -1,3 +1,4 @@
 - 确保安装了 `最新版本` 的 [LinguaGacha](https://github.com/neavo/LinguaGacha) 应用
 - 在 `接口管理` 页面激活 `自定义 OpenAI 接口`
 - 在 `编辑接口` 页面 `模型名称` 区域，点击右侧按钮，选择 `在线获取` 获取并模型名称
+- 正常使用即可
