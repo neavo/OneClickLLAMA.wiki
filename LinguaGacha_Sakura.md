@@ -1,2 +1,3 @@
 - 确保安装了 `最新版本` 的 [LinguaGacha](https://github.com/neavo/LinguaGacha) 应用
-- 启动应用，在 `接口管理` 页面激活 `SakuraLLM`
+- 在 `接口管理` 页面激活 `SakuraLLM`
+- 正常使用即可
